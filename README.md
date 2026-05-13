@@ -131,4 +131,4 @@ All listed in `requirements.txt` and installed in `.venv`:
 
 ## Security Note
 
-> ⚠️ Never commit your `.env` file or paste your API key directly in code. The `.gitignore` already excludes `.env` so your key stays safe.
+> ⚠️ Never commit your `.env` file or expose your API key publicly.
